@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "642747762115",
+    "project_id": "mopro-tp-mod-13",
+    "storage_bucket": "mopro-tp-mod-13.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:642747762115:android:deef22604295f7bac7a976",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAWS0SI-fhWrDvjC0HRtoQcE4ew3grJW2M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
